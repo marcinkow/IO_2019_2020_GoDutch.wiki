@@ -1,4 +1,4 @@
-Skład grupy: Marcin Kowalczyk, Szymon Jabłoński, Jędrzej Leder
+Skład grupy: Marcin Kowalczyk, Szymon Jabłoński, Jędrzej Leder 
 Temat projektu: Go Dutch(czytanie paragonów)
 Rodzaj aplikacji: mobilna
 Języki programowania: Java
